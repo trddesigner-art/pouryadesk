@@ -1,4 +1,14 @@
-<?php $currentPage = 'dashboard'; ?>
+<?php
+$currentPage = 'dashboard';
+if (session_status() === PHP_SESSION_NONE) {
+    session_start();
+}
+if (!isset($_SESSION['user_id'])) {
+    header('Location: login.php');
+    exit;
+}
+?>
+
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
@@ -10,6 +20,8 @@
 <body>
 
     <?php include 'includes/sidebar.php'; ?>
+
+    
 
     <main class="main-content">
         <header class="topbar">

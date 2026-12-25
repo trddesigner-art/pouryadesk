@@ -1,13 +1,5 @@
 <?php
-if (session_status() === PHP_SESSION_NONE) {
-    session_start();
-}
 
-// بررسی ورود
-if (!isset($_SESSION['user_id'])) {
-    header('Location: login.php');
-    exit;
-}
 
 $user_name = $_SESSION['full_name'] ?? 'کاربر';
 $user_role = $_SESSION['role_name'] ?? 'employee';
