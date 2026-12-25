@@ -1,0 +1,208 @@
+/* --- Leave List Page Styles --- */
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.page-header h1 {
+    margin: 0;
+}
+
+.btn-primary {
+    background-color: #8b6248;
+    color: #ffffff;
+    padding: 0.65rem 1.25rem;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: opacity 0.2s;
+    display: inline-block;
+}
+
+.btn-primary:hover {
+    opacity: 0.9;
+}
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: right;
+}
+
+.data-table th,
+.data-table td {
+    padding: 0.9rem 1rem;
+    border-bottom: 1px solid #e5e9ee;
+    font-size: 0.9rem;
+}
+
+.data-table th {
+    background-color: #f1f4f7;
+    color: #333333;
+    font-weight: 700;
+}
+
+.data-table tbody tr:hover {
+    background-color: #fafbfc;
+}
+
+/* Actions Column */
+.actions {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+.action-btn {
+    width: 32px;
+    height: 32px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    font-weight: bold;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.15s, opacity 0.2s;
+}
+
+.action-btn:hover {
+    transform: scale(1.08);
+}
+
+.action-btn.approve {
+    background-color: #e6f4ea;
+    color: #1e7e34;
+}
+
+.action-btn.reject {
+    background-color: #fde8e8;
+    color: #c82333;
+}
+
+.done-label {
+    font-size: 0.8rem;
+    color: #888888;
+}
+
+/* استایل بخش تقویم مرخصی‌ها */
+.calendar-card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    margin-top: 30px;
+    padding: 24px;
+}
+
+.calendar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #f1f4f7;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+
+.calendar-header h3 {
+    margin: 0;
+    font-size: 1.1rem;
+    color: #2c3e50;
+}
+
+.calendar-legend {
+    display: flex;
+    gap: 15px;
+    font-size: 0.85rem;
+    color: #555;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.dot.leave-daily, .day-cell.daily .badge {
+    background-color: #8b6248; /* قهوه‌ای تم */
+    color: #fff;
+}
+
+.dot.leave-hourly, .day-cell.hourly .badge {
+    background-color: #72b8df; /* آبی آسمانی تم */
+    color: #fff;
+}
+
+.dot.holiday, .day-cell.holiday {
+    background-color: #ffebee;
+    color: #d32f2f;
+}
+
+/* شبکه تقویم ماهانه */
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 8px;
+    text-align: center;
+}
+
+.day-name {
+    font-weight: bold;
+    padding: 10px 0;
+    color: #8b6248;
+    background-color: #f1f4f7;
+    border-radius: 6px;
+    font-size: 0.9rem;
+}
+
+.day-cell {
+    min-height: 65px;
+    border: 1px solid #eef2f5;
+    border-radius: 8px;
+    padding: 6px 4px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.9rem;
+    background-color: #fafbfc;
+    transition: 0.2s;
+}
+
+.day-cell:hover:not(.empty) {
+    border-color: #72b8df;
+    background-color: #fff;
+}
+
+.day-cell.empty {
+    border: none;
+    background: transparent;
+}
+
+.day-cell.holiday {
+    font-weight: bold;
+}
+
+.day-cell .num {
+    font-weight: 500;
+}
+
+.day-cell .badge {
+    font-size: 0.7rem;
+    padding: 2px 6px;
+    border-radius: 4px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 100%;
+}

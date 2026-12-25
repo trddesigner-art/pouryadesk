@@ -1,0 +1,233 @@
+[17-Aug-2025 18:24:31 Asia/Tehran] PHP Warning:  require(/home/piavsccg/public_html/../your_project_folder/vendor/autoload.php): Failed to open stream: No such file or directory in /home/piavsccg/public_html/index.php on line 14
+[17-Aug-2025 18:24:31 Asia/Tehran] PHP Warning:  require(/home/piavsccg/public_html/../your_project_folder/vendor/autoload.php): Failed to open stream: No such file or directory in /home/piavsccg/public_html/index.php on line 14
+[17-Aug-2025 18:24:31 Asia/Tehran] PHP Fatal error:  Uncaught Error: Failed opening required '/home/piavsccg/public_html/../your_project_folder/vendor/autoload.php' (include_path='.:/usr/lib/php:/usr/local/lib/php') in /home/piavsccg/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/piavsccg/public_html/index.php on line 14
+[17-Aug-2025 22:46:54 Asia/Tehran] PHP Warning:  require(/home/piavsccg/public_html/../your_project_folder/vendor/autoload.php): Failed to open stream: No such file or directory in /home/piavsccg/public_html/index.php on line 14
+[17-Aug-2025 22:46:54 Asia/Tehran] PHP Warning:  require(/home/piavsccg/public_html/../your_project_folder/vendor/autoload.php): Failed to open stream: No such file or directory in /home/piavsccg/public_html/index.php on line 14
+[17-Aug-2025 22:46:54 Asia/Tehran] PHP Fatal error:  Uncaught Error: Failed opening required '/home/piavsccg/public_html/../your_project_folder/vendor/autoload.php' (include_path='.:/usr/lib/php:/usr/local/lib/php') in /home/piavsccg/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/piavsccg/public_html/index.php on line 14
+[17-Aug-2025 22:47:14 Asia/Tehran] PHP Warning:  require(/home/piavsccg/public_html/../your_project_folder/vendor/autoload.php): Failed to open stream: No such file or directory in /home/piavsccg/public_html/index.php on line 14
+[17-Aug-2025 22:47:14 Asia/Tehran] PHP Warning:  require(/home/piavsccg/public_html/../your_project_folder/vendor/autoload.php): Failed to open stream: No such file or directory in /home/piavsccg/public_html/index.php on line 14
+[17-Aug-2025 22:47:14 Asia/Tehran] PHP Fatal error:  Uncaught Error: Failed opening required '/home/piavsccg/public_html/../your_project_folder/vendor/autoload.php' (include_path='.:/usr/lib/php:/usr/local/lib/php') in /home/piavsccg/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/piavsccg/public_html/index.php on line 14
+[17-Aug-2025 23:19:29 Asia/Tehran] PHP Warning:  require(/home/piavsccg/public_html/../your_project_folder/vendor/autoload.php): Failed to open stream: No such file or directory in /home/piavsccg/public_html/index.php on line 14
+[17-Aug-2025 23:19:29 Asia/Tehran] PHP Warning:  require(/home/piavsccg/public_html/../your_project_folder/vendor/autoload.php): Failed to open stream: No such file or directory in /home/piavsccg/public_html/index.php on line 14
+[17-Aug-2025 23:19:29 Asia/Tehran] PHP Fatal error:  Uncaught Error: Failed opening required '/home/piavsccg/public_html/../your_project_folder/vendor/autoload.php' (include_path='.:/usr/lib/php:/usr/local/lib/php') in /home/piavsccg/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/piavsccg/public_html/index.php on line 14
+[17-Aug-2025 23:19:30 Asia/Tehran] PHP Warning:  require(/home/piavsccg/public_html/../your_project_folder/vendor/autoload.php): Failed to open stream: No such file or directory in /home/piavsccg/public_html/index.php on line 14
+[17-Aug-2025 23:19:30 Asia/Tehran] PHP Warning:  require(/home/piavsccg/public_html/../your_project_folder/vendor/autoload.php): Failed to open stream: No such file or directory in /home/piavsccg/public_html/index.php on line 14
+[17-Aug-2025 23:19:30 Asia/Tehran] PHP Fatal error:  Uncaught Error: Failed opening required '/home/piavsccg/public_html/../your_project_folder/vendor/autoload.php' (include_path='.:/usr/lib/php:/usr/local/lib/php') in /home/piavsccg/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/piavsccg/public_html/index.php on line 14
+[17-Aug-2025 23:31:23 Asia/Tehran] PHP Warning:  require(/home/piavsccg/public_html/../your_project_folder/vendor/autoload.php): Failed to open stream: No such file or directory in /home/piavsccg/public_html/index.php on line 14
+[17-Aug-2025 23:31:23 Asia/Tehran] PHP Warning:  require(/home/piavsccg/public_html/../your_project_folder/vendor/autoload.php): Failed to open stream: No such file or directory in /home/piavsccg/public_html/index.php on line 14
+[17-Aug-2025 23:31:23 Asia/Tehran] PHP Fatal error:  Uncaught Error: Failed opening required '/home/piavsccg/public_html/../your_project_folder/vendor/autoload.php' (include_path='.:/usr/lib/php:/usr/local/lib/php') in /home/piavsccg/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/piavsccg/public_html/index.php on line 14
+[17-Aug-2025 23:31:25 Asia/Tehran] PHP Warning:  require(/home/piavsccg/public_html/../your_project_folder/vendor/autoload.php): Failed to open stream: No such file or directory in /home/piavsccg/public_html/index.php on line 14
+[17-Aug-2025 23:31:25 Asia/Tehran] PHP Warning:  require(/home/piavsccg/public_html/../your_project_folder/vendor/autoload.php): Failed to open stream: No such file or directory in /home/piavsccg/public_html/index.php on line 14
+[17-Aug-2025 23:31:25 Asia/Tehran] PHP Fatal error:  Uncaught Error: Failed opening required '/home/piavsccg/public_html/../your_project_folder/vendor/autoload.php' (include_path='.:/usr/lib/php:/usr/local/lib/php') in /home/piavsccg/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/piavsccg/public_html/index.php on line 14
+[17-Aug-2025 23:31:27 Asia/Tehran] PHP Warning:  require(/home/piavsccg/public_html/../your_project_folder/vendor/autoload.php): Failed to open stream: No such file or directory in /home/piavsccg/public_html/index.php on line 14
+[17-Aug-2025 23:31:27 Asia/Tehran] PHP Warning:  require(/home/piavsccg/public_html/../your_project_folder/vendor/autoload.php): Failed to open stream: No such file or directory in /home/piavsccg/public_html/index.php on line 14
+[17-Aug-2025 23:31:27 Asia/Tehran] PHP Fatal error:  Uncaught Error: Failed opening required '/home/piavsccg/public_html/../your_project_folder/vendor/autoload.php' (include_path='.:/usr/lib/php:/usr/local/lib/php') in /home/piavsccg/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/piavsccg/public_html/index.php on line 14
+[17-Aug-2025 23:31:29 Asia/Tehran] PHP Warning:  require(/home/piavsccg/public_html/../your_project_folder/vendor/autoload.php): Failed to open stream: No such file or directory in /home/piavsccg/public_html/index.php on line 14
+[17-Aug-2025 23:31:29 Asia/Tehran] PHP Warning:  require(/home/piavsccg/public_html/../your_project_folder/vendor/autoload.php): Failed to open stream: No such file or directory in /home/piavsccg/public_html/index.php on line 14
+[17-Aug-2025 23:31:29 Asia/Tehran] PHP Fatal error:  Uncaught Error: Failed opening required '/home/piavsccg/public_html/../your_project_folder/vendor/autoload.php' (include_path='.:/usr/lib/php:/usr/local/lib/php') in /home/piavsccg/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/piavsccg/public_html/index.php on line 14
+[17-Aug-2025 23:31:43 Asia/Tehran] PHP Warning:  require(/home/piavsccg/public_html/../your_project_folder/vendor/autoload.php): Failed to open stream: No such file or directory in /home/piavsccg/public_html/index.php on line 14
+[17-Aug-2025 23:31:43 Asia/Tehran] PHP Warning:  require(/home/piavsccg/public_html/../your_project_folder/vendor/autoload.php): Failed to open stream: No such file or directory in /home/piavsccg/public_html/index.php on line 14
+[17-Aug-2025 23:31:43 Asia/Tehran] PHP Fatal error:  Uncaught Error: Failed opening required '/home/piavsccg/public_html/../your_project_folder/vendor/autoload.php' (include_path='.:/usr/lib/php:/usr/local/lib/php') in /home/piavsccg/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/piavsccg/public_html/index.php on line 14
+[17-Aug-2025 23:31:44 Asia/Tehran] PHP Warning:  require(/home/piavsccg/public_html/../your_project_folder/vendor/autoload.php): Failed to open stream: No such file or directory in /home/piavsccg/public_html/index.php on line 14
+[17-Aug-2025 23:31:44 Asia/Tehran] PHP Warning:  require(/home/piavsccg/public_html/../your_project_folder/vendor/autoload.php): Failed to open stream: No such file or directory in /home/piavsccg/public_html/index.php on line 14
+[17-Aug-2025 23:31:44 Asia/Tehran] PHP Fatal error:  Uncaught Error: Failed opening required '/home/piavsccg/public_html/../your_project_folder/vendor/autoload.php' (include_path='.:/usr/lib/php:/usr/local/lib/php') in /home/piavsccg/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/piavsccg/public_html/index.php on line 14
+[17-Aug-2025 23:31:45 Asia/Tehran] PHP Warning:  require(/home/piavsccg/public_html/../your_project_folder/vendor/autoload.php): Failed to open stream: No such file or directory in /home/piavsccg/public_html/index.php on line 14
+[17-Aug-2025 23:31:45 Asia/Tehran] PHP Warning:  require(/home/piavsccg/public_html/../your_project_folder/vendor/autoload.php): Failed to open stream: No such file or directory in /home/piavsccg/public_html/index.php on line 14
+[17-Aug-2025 23:31:45 Asia/Tehran] PHP Fatal error:  Uncaught Error: Failed opening required '/home/piavsccg/public_html/../your_project_folder/vendor/autoload.php' (include_path='.:/usr/lib/php:/usr/local/lib/php') in /home/piavsccg/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/piavsccg/public_html/index.php on line 14
+[17-Aug-2025 23:35:00 Asia/Tehran] PHP Warning:  require(/home/piavsccg/public_html/../laravel_project/vendor/autoload.php): Failed to open stream: No such file or directory in /home/piavsccg/public_html/index.php on line 14
+[17-Aug-2025 23:35:00 Asia/Tehran] PHP Warning:  require(/home/piavsccg/public_html/../laravel_project/vendor/autoload.php): Failed to open stream: No such file or directory in /home/piavsccg/public_html/index.php on line 14
+[17-Aug-2025 23:35:00 Asia/Tehran] PHP Fatal error:  Uncaught Error: Failed opening required '/home/piavsccg/public_html/../laravel_project/vendor/autoload.php' (include_path='.:/usr/lib/php:/usr/local/lib/php') in /home/piavsccg/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/piavsccg/public_html/index.php on line 14
+[17-Aug-2025 23:35:02 Asia/Tehran] PHP Warning:  require(/home/piavsccg/public_html/../laravel_project/vendor/autoload.php): Failed to open stream: No such file or directory in /home/piavsccg/public_html/index.php on line 14
+[17-Aug-2025 23:35:02 Asia/Tehran] PHP Warning:  require(/home/piavsccg/public_html/../laravel_project/vendor/autoload.php): Failed to open stream: No such file or directory in /home/piavsccg/public_html/index.php on line 14
+[17-Aug-2025 23:35:02 Asia/Tehran] PHP Fatal error:  Uncaught Error: Failed opening required '/home/piavsccg/public_html/../laravel_project/vendor/autoload.php' (include_path='.:/usr/lib/php:/usr/local/lib/php') in /home/piavsccg/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/piavsccg/public_html/index.php on line 14
+[17-Aug-2025 23:43:20 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.32. in /home/piavsccg/public_html/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/piavsccg/public_html/vendor/composer/autoload_real.php(25): require()
+#1 /home/piavsccg/public_html/vendor/autoload.php(22): ComposerAutoloaderInit88970a0117c062eed55fa8728fc43833::getLoader()
+#2 /home/piavsccg/public_html/index.php(14): require('/home/piavsccg/...')
+#3 {main}
+  thrown in /home/piavsccg/public_html/vendor/composer/platform_check.php on line 22
+[18-Aug-2025 13:51:33 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.32. in /home/piavsccg/public_html/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/piavsccg/public_html/vendor/composer/autoload_real.php(25): require()
+#1 /home/piavsccg/public_html/vendor/autoload.php(22): ComposerAutoloaderInit88970a0117c062eed55fa8728fc43833::getLoader()
+#2 /home/piavsccg/public_html/index.php(14): require('/home/piavsccg/...')
+#3 {main}
+  thrown in /home/piavsccg/public_html/vendor/composer/platform_check.php on line 22
+[18-Aug-2025 13:51:35 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.32. in /home/piavsccg/public_html/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/piavsccg/public_html/vendor/composer/autoload_real.php(25): require()
+#1 /home/piavsccg/public_html/vendor/autoload.php(22): ComposerAutoloaderInit88970a0117c062eed55fa8728fc43833::getLoader()
+#2 /home/piavsccg/public_html/index.php(14): require('/home/piavsccg/...')
+#3 {main}
+  thrown in /home/piavsccg/public_html/vendor/composer/platform_check.php on line 22
+[18-Aug-2025 13:51:36 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.32. in /home/piavsccg/public_html/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/piavsccg/public_html/vendor/composer/autoload_real.php(25): require()
+#1 /home/piavsccg/public_html/vendor/autoload.php(22): ComposerAutoloaderInit88970a0117c062eed55fa8728fc43833::getLoader()
+#2 /home/piavsccg/public_html/index.php(14): require('/home/piavsccg/...')
+#3 {main}
+  thrown in /home/piavsccg/public_html/vendor/composer/platform_check.php on line 22
+[18-Aug-2025 13:57:43 Asia/Tehran] PHP Fatal error:  Uncaught Error: Call to undefined function phpinfo() in /home/piavsccg/public_html/phpinfo.php:1
+Stack trace:
+#0 {main}
+  thrown in /home/piavsccg/public_html/phpinfo.php on line 1
+[18-Aug-2025 14:00:29 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.32. in /home/piavsccg/public_html/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/piavsccg/public_html/vendor/composer/autoload_real.php(25): require()
+#1 /home/piavsccg/public_html/vendor/autoload.php(22): ComposerAutoloaderInit88970a0117c062eed55fa8728fc43833::getLoader()
+#2 /home/piavsccg/public_html/index.php(14): require('/home/piavsccg/...')
+#3 {main}
+  thrown in /home/piavsccg/public_html/vendor/composer/platform_check.php on line 22
+[18-Aug-2025 14:00:30 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.32. in /home/piavsccg/public_html/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/piavsccg/public_html/vendor/composer/autoload_real.php(25): require()
+#1 /home/piavsccg/public_html/vendor/autoload.php(22): ComposerAutoloaderInit88970a0117c062eed55fa8728fc43833::getLoader()
+#2 /home/piavsccg/public_html/index.php(14): require('/home/piavsccg/...')
+#3 {main}
+  thrown in /home/piavsccg/public_html/vendor/composer/platform_check.php on line 22
+[18-Aug-2025 14:00:34 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.32. in /home/piavsccg/public_html/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/piavsccg/public_html/vendor/composer/autoload_real.php(25): require()
+#1 /home/piavsccg/public_html/vendor/autoload.php(22): ComposerAutoloaderInit88970a0117c062eed55fa8728fc43833::getLoader()
+#2 /home/piavsccg/public_html/index.php(14): require('/home/piavsccg/...')
+#3 {main}
+  thrown in /home/piavsccg/public_html/vendor/composer/platform_check.php on line 22
+[18-Aug-2025 14:00:35 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.32. in /home/piavsccg/public_html/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/piavsccg/public_html/vendor/composer/autoload_real.php(25): require()
+#1 /home/piavsccg/public_html/vendor/autoload.php(22): ComposerAutoloaderInit88970a0117c062eed55fa8728fc43833::getLoader()
+#2 /home/piavsccg/public_html/index.php(14): require('/home/piavsccg/...')
+#3 {main}
+  thrown in /home/piavsccg/public_html/vendor/composer/platform_check.php on line 22
+[18-Aug-2025 14:00:36 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.32. in /home/piavsccg/public_html/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/piavsccg/public_html/vendor/composer/autoload_real.php(25): require()
+#1 /home/piavsccg/public_html/vendor/autoload.php(22): ComposerAutoloaderInit88970a0117c062eed55fa8728fc43833::getLoader()
+#2 /home/piavsccg/public_html/index.php(14): require('/home/piavsccg/...')
+#3 {main}
+  thrown in /home/piavsccg/public_html/vendor/composer/platform_check.php on line 22
+[18-Aug-2025 14:00:37 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.32. in /home/piavsccg/public_html/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/piavsccg/public_html/vendor/composer/autoload_real.php(25): require()
+#1 /home/piavsccg/public_html/vendor/autoload.php(22): ComposerAutoloaderInit88970a0117c062eed55fa8728fc43833::getLoader()
+#2 /home/piavsccg/public_html/index.php(14): require('/home/piavsccg/...')
+#3 {main}
+  thrown in /home/piavsccg/public_html/vendor/composer/platform_check.php on line 22
+[18-Aug-2025 14:00:38 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.32. in /home/piavsccg/public_html/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/piavsccg/public_html/vendor/composer/autoload_real.php(25): require()
+#1 /home/piavsccg/public_html/vendor/autoload.php(22): ComposerAutoloaderInit88970a0117c062eed55fa8728fc43833::getLoader()
+#2 /home/piavsccg/public_html/index.php(14): require('/home/piavsccg/...')
+#3 {main}
+  thrown in /home/piavsccg/public_html/vendor/composer/platform_check.php on line 22
+[18-Aug-2025 14:00:38 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.32. in /home/piavsccg/public_html/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/piavsccg/public_html/vendor/composer/autoload_real.php(25): require()
+#1 /home/piavsccg/public_html/vendor/autoload.php(22): ComposerAutoloaderInit88970a0117c062eed55fa8728fc43833::getLoader()
+#2 /home/piavsccg/public_html/index.php(14): require('/home/piavsccg/...')
+#3 {main}
+  thrown in /home/piavsccg/public_html/vendor/composer/platform_check.php on line 22
+[18-Aug-2025 14:00:39 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.32. in /home/piavsccg/public_html/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/piavsccg/public_html/vendor/composer/autoload_real.php(25): require()
+#1 /home/piavsccg/public_html/vendor/autoload.php(22): ComposerAutoloaderInit88970a0117c062eed55fa8728fc43833::getLoader()
+#2 /home/piavsccg/public_html/index.php(14): require('/home/piavsccg/...')
+#3 {main}
+  thrown in /home/piavsccg/public_html/vendor/composer/platform_check.php on line 22
+[18-Aug-2025 14:01:50 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.32. in /home/piavsccg/public_html/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/piavsccg/public_html/vendor/composer/autoload_real.php(25): require()
+#1 /home/piavsccg/public_html/vendor/autoload.php(22): ComposerAutoloaderInit88970a0117c062eed55fa8728fc43833::getLoader()
+#2 /home/piavsccg/public_html/index.php(14): require('/home/piavsccg/...')
+#3 {main}
+  thrown in /home/piavsccg/public_html/vendor/composer/platform_check.php on line 22
+[18-Aug-2025 14:01:51 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.32. in /home/piavsccg/public_html/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/piavsccg/public_html/vendor/composer/autoload_real.php(25): require()
+#1 /home/piavsccg/public_html/vendor/autoload.php(22): ComposerAutoloaderInit88970a0117c062eed55fa8728fc43833::getLoader()
+#2 /home/piavsccg/public_html/index.php(14): require('/home/piavsccg/...')
+#3 {main}
+  thrown in /home/piavsccg/public_html/vendor/composer/platform_check.php on line 22
+[18-Aug-2025 14:01:53 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.32. in /home/piavsccg/public_html/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/piavsccg/public_html/vendor/composer/autoload_real.php(25): require()
+#1 /home/piavsccg/public_html/vendor/autoload.php(22): ComposerAutoloaderInit88970a0117c062eed55fa8728fc43833::getLoader()
+#2 /home/piavsccg/public_html/index.php(14): require('/home/piavsccg/...')
+#3 {main}
+  thrown in /home/piavsccg/public_html/vendor/composer/platform_check.php on line 22
+[18-Aug-2025 14:04:29 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.32. in /home/piavsccg/public_html/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/piavsccg/public_html/vendor/composer/autoload_real.php(25): require()
+#1 /home/piavsccg/public_html/vendor/autoload.php(22): ComposerAutoloaderInit88970a0117c062eed55fa8728fc43833::getLoader()
+#2 /home/piavsccg/public_html/index.php(14): require('/home/piavsccg/...')
+#3 {main}
+  thrown in /home/piavsccg/public_html/vendor/composer/platform_check.php on line 22
+[18-Aug-2025 14:04:31 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.32. in /home/piavsccg/public_html/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/piavsccg/public_html/vendor/composer/autoload_real.php(25): require()
+#1 /home/piavsccg/public_html/vendor/autoload.php(22): ComposerAutoloaderInit88970a0117c062eed55fa8728fc43833::getLoader()
+#2 /home/piavsccg/public_html/index.php(14): require('/home/piavsccg/...')
+#3 {main}
+  thrown in /home/piavsccg/public_html/vendor/composer/platform_check.php on line 22
+[18-Aug-2025 14:04:32 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.32. in /home/piavsccg/public_html/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/piavsccg/public_html/vendor/composer/autoload_real.php(25): require()
+#1 /home/piavsccg/public_html/vendor/autoload.php(22): ComposerAutoloaderInit88970a0117c062eed55fa8728fc43833::getLoader()
+#2 /home/piavsccg/public_html/index.php(14): require('/home/piavsccg/...')
+#3 {main}
+  thrown in /home/piavsccg/public_html/vendor/composer/platform_check.php on line 22
+[18-Aug-2025 14:06:38 Asia/Tehran] PHP Warning:  require(/home/piavsccg/public_html/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/piavsccg/public_html/index.php on line 14
+[18-Aug-2025 14:06:38 Asia/Tehran] PHP Warning:  require(/home/piavsccg/public_html/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/piavsccg/public_html/index.php on line 14
+[18-Aug-2025 14:06:38 Asia/Tehran] PHP Fatal error:  Uncaught Error: Failed opening required '/home/piavsccg/public_html/../vendor/autoload.php' (include_path='.:/usr/lib/php:/usr/local/lib/php') in /home/piavsccg/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/piavsccg/public_html/index.php on line 14
+[18-Aug-2025 14:06:41 Asia/Tehran] PHP Warning:  require(/home/piavsccg/public_html/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/piavsccg/public_html/index.php on line 14
+[18-Aug-2025 14:06:41 Asia/Tehran] PHP Warning:  require(/home/piavsccg/public_html/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/piavsccg/public_html/index.php on line 14
+[18-Aug-2025 14:06:41 Asia/Tehran] PHP Fatal error:  Uncaught Error: Failed opening required '/home/piavsccg/public_html/../vendor/autoload.php' (include_path='.:/usr/lib/php:/usr/local/lib/php') in /home/piavsccg/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/piavsccg/public_html/index.php on line 14

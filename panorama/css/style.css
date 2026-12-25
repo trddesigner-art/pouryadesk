@@ -1,0 +1,382 @@
+/* ==== فارسی: فونت Vazirmatn به صورت وب ==== */
+@font-face {
+    font-family: 'Vazirmatn';
+    src: url('../fonts/Vazirmatn-Medium.woff2') format('woff2'),
+         url('../fonts/Vazirmatn-Medium.woff') format('woff');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Vazirmatn';
+    src: url('../fonts/Vazirmatn-Bold.woff2') format('woff2'),
+         url('../fonts/Vazirmatn-Bold.woff') format('woff');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Reset ساده */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Vazirmatn', Tahoma, sans-serif;
+    direction: rtl;
+    
+    
+}
+
+body {
+   
+    flex-direction: column; /* آیتم‌ها را زیر هم قرار می‌دهد */
+    /* justify-content و align-items را حذف کن یا تغییر بده */
+    /* به جای justify-content: center; از justify-content: flex-start; استفاده کن */
+    justify-content: flex-start; /* محتوا را از بالا شروع می‌کند */
+    align-items: center; /* محتوا را افقی وسط‌چین می‌کند */
+     font-family: 'Vazirmatn', Tahoma, sans-serif;
+    direction: rtl;
+    background-image:url('img/services-bg.png');
+    background-repeat:repeat;
+    background-size:auto;
+}
+
+.login-box{
+    width: 400px;
+    max-width: 90%;
+    margin: 80px auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+/* تیتر */
+.container h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+/* اینپوت‌ها */
+input[type="text"],
+input[type="password"],
+input[type="file"] {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #4a90e2;
+    outline: none;
+}
+
+.upload-box{
+
+    width: 400px;
+    max-width: 90%;
+    margin: 80px auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    
+}
+
+/* دکمه */
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #4a90e2;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #357bd8;
+}
+
+/* پیام خطا */
+.error {
+    color: red;
+    margin-top: 10px;
+    text-align: center;
+}
+/*با عث میشه فرم وورد ثبت نام مرتب زیر هم قرار بگیره  */
+form{
+    display:flex;
+    flex-direction:column;
+}
+
+
+
+
+
+
+/* دکمه خروج */
+.logout-btn{
+    font-size:14px;
+    text-decoration:none;
+    color:#fff;
+    background:#e74c3c;
+    padding:6px 10px;
+    border-radius:5px;
+}
+.logout-btn:hover{
+    background:#c0392b;
+}
+
+
+/* گروه‌های فرم */
+.form-group{
+    display:flex;
+    flex-direction:column;
+    gap:6px;
+}
+
+/* لیبل‌ها */
+.form-group label{
+    font-size:14px;
+    color:#333;
+}
+
+/* اینپوت‌ها */
+.form-group input[type="text"],
+.form-group input[type="file"]{
+    padding:8px 10px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    font-size:14px;
+}
+
+/* hint زیر input فایل */
+.hint{
+    font-size:12px;
+    color:#888;
+}
+
+/* دکمه اصلی */
+.btn-primary{
+    border:none;
+    padding:10px 0;
+    border-radius:6px;
+    background:#3498db;
+    color:#fff;
+    font-size:15px;
+    cursor:pointer;
+    margin-top:10px;
+}
+.btn-primary:hover{
+    background:#2980b9;
+}
+
+/* پیام خطا */
+.error{
+    margin-top:15px;
+    padding:10px;
+    background:#ffe6e6;
+    color:#c0392b;
+    border-radius:5px;
+    font-size:13px;
+}
+
+
+
+
+/* استایل واحد برای هدر همه صفحات */
+
+
+.nav-container {
+    width: 90%;
+    max-width: 1200px;
+
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #fff;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 16px;
+    direction: ltr
+}
+
+.nav-links a:hover {
+    color: #f39c12;
+
+}
+
+.site-header{
+  max-width:1200px;
+  margin:0 auto;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+
+}
+
+/* container عمومی صفحات */
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:40px auto;
+    text-align:center;
+}
+
+
+/* گالری پروژه ها */
+
+.gallery{
+    display:grid;
+    grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+    margin-top:30px;
+}
+
+
+/* کارت پروژه */
+
+.card{
+    background:#fff;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 4px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+    /* border: 2px solid #99999986;; */
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+
+.card h3{
+    padding:15px;
+    font-size:18px;
+}
+
+
+/* دکمه مشاهده */
+
+.btn{
+    display:inline-block;
+    margin-bottom:20px;
+    padding:10px 20px;
+    background:#f6d8b6;
+    color:#1f316f;
+    text-decoration:none;
+    border-radius:6px;
+}
+
+.btn:hover{
+    background:#0056b3;
+}
+
+
+.back-btn {
+    text-decoration: none;
+    background: #555;
+    color: #fff;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: background 0.3s;
+}
+
+.back-btn:hover {
+    background: #333;
+}
+
+
+
+/* این کد ها مربوط یه کارت ها گالری هستند */
+
+.card{
+    position: relative;
+    overflow: hidden;
+}
+
+.delete-btn{
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    width: 38px;
+    height: 38px;
+    background: rgba(231, 76, 60, 0.95);
+    color: white;
+    border-radius: 50%;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    opacity: 0;
+    transition: 0.3s;
+    z-index: 10;
+    backdrop-filter: blur(4px);
+}
+
+.card:hover .delete-btn{
+    opacity: 1;
+    transform: scale(1.08);
+}
+
+.delete-btn:hover{
+    background: #c0392b;
+}
+
+
+/* این قسمت مربوط به هدر می باشد */
+
+
+
+.header-inner {
+    background: #7395ae;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    direction: ltr;
+}
+
+.header-inner nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+
+
+html, body, * {
+    font-family: 'Vazirmatn', Tahoma, sans-serif !important;
+
+    
+}
