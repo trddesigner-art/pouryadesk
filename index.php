@@ -96,12 +96,22 @@ function icon_svg($name) {
   }
   h1 .blue { color:#3b82f6; }
 
-  .tools {
-    display:flex;
-    justify-content:center;
-    gap:clamp(24px,6vw,72px);
-    flex-wrap:wrap;
-  }
+.tools {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    max-width: 600px;
+    width: 100%;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+.tool-card {
+    flex: 1 1 140px;
+    max-width: 180px;
+    /* بقیه استایل‌های کارت شما */
+}
 
   .tool {
     text-decoration:none;
@@ -140,10 +150,15 @@ function icon_svg($name) {
 
   footer { margin-top:70px; font-size:12px; color:#64748b; position:relative; z-index:1; }
 
-  @media (max-width:480px){
-    .tool-icon{ width:96px; height:96px; border-radius:22px; }
-    .tool-icon svg{ width:48px; height:48px; }
-  }
+@media (max-width: 480px) {
+    .tools {
+        flex-direction: column;
+        align-items: center;
+    }
+    .tool-card {
+        width: 100%;
+        max-width: 240px;
+    }
 </style>
 </head>
 <body>
