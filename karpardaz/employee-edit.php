@@ -1,13 +1,25 @@
 <?php
-require_once 'includes/db.php';
-require_once 'includes/sidebar.php';
+if (session_status() === PHP_SESSION_NONE) {
+    session_start();
+}
 
-// بررسی دسترسی مدیر
-$current_role = $_SESSION['role_name'] ?? '';
-if ($current_role !== 'super_admin' && $current_role !== 'manager') {
+if (!isset($_SESSION['user_id'])) {
+    header('Location: login.php');
+    exit;
+}
+
+$is_admin = in_array($_SESSION['role_name'] ?? '', ['super_admin', 'manager'], true);
+if (!$is_admin) {
     header('Location: index.php');
     exit;
 }
+
+require_once 'includes/db.php';
+
+// پردازش ویرایش / ذخیره فرم و هر header() دیگری باید همین‌جا، قبل از سایدبار باشد
+
+
+
 
 $message = '';
 $message_type = '';
