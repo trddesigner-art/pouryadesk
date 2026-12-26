@@ -18,11 +18,7 @@ if (!$is_admin) {
 
 
 require_once 'includes/db.php';
-require_once 'includes/sidebar.php';
 
-$role_name = $_SESSION['role_name'] ?? '';
-$is_admin = ($role_name === 'super_admin' || $role_name === 'manager');
-if (!$is_admin) { header('Location: index.php'); exit; }
 
 $id = (int)($_GET['id'] ?? 0);
 if (!$id) { header('Location: leave-list.php'); exit; }
