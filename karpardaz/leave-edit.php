@@ -1,4 +1,22 @@
+
 <?php
+if (session_status() === PHP_SESSION_NONE) {
+    session_start();
+}
+
+if (!isset($_SESSION['user_id'])) {
+    header('Location: login.php');
+    exit;
+}
+
+$is_admin = in_array($_SESSION['role_name'] ?? '', ['super_admin', 'manager'], true);
+if (!$is_admin) {
+    header('Location: index.php');
+    exit;
+}
+
+
+
 require_once 'includes/db.php';
 require_once 'includes/sidebar.php';
 
