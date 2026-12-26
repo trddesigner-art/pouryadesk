@@ -186,6 +186,11 @@ $remaining_display_hours = round($remaining_hours - ($remaining_display_days * $
     </style>
 </head>
 <body>
+
+<body>
+<?php include 'includes/sidebar.php'; ?>
+    <div class="dashboard-container">
+
     <div class="dashboard-container">
         <main class="main-content">
             <header class="top-header">
