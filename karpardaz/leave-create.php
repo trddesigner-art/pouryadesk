@@ -266,7 +266,8 @@ if ($date_error === '' && !empty($user_id)) {
                         SELECT mobile FROM users
                         WHERE role_id IN (
                             SELECT id FROM roles
-                            WHERE name IN ('super_admin','manager')
+                            WHERE role_name IN ('super_admin','manager')
+
                             OR title IN ('مدیر ارشد','مدیر')
                         )
                         AND mobile IS NOT NULL AND mobile <> ''
