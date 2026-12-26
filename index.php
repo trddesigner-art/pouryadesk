@@ -1,6 +1,5 @@
 <?php
 // My Tools - صفحه اصلی
-// ابزارها را اینجا تعریف کنید؛ لینک هر ابزار در فیلد url قرار می‌گیرد.
 $tools = [
     [
         'title' => 'حسابداری',
@@ -20,6 +19,12 @@ $tools = [
         'class' => 'orange',
         'icon'  => 'briefcase',
     ],
+    [
+        'title' => 'به زودی...',
+        'url'   => '#',
+        'class' => 'gray',
+        'icon'  => 'soon',
+    ],
 ];
 
 function icon_svg($name) {
@@ -29,7 +34,9 @@ function icon_svg($name) {
         case 'panorama':
             return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9a8 8 0 0 1 13.5-3"/><path d="M18 3v3h-3"/><path d="M20 15a8 8 0 0 1-13.5 3"/><path d="M6 21v-3h3"/></svg><span class="icon-text">360°</span>';
         case 'briefcase':
-            return '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 6V5a3 3 0 0 1 3-3v0a3 3 0 0 1 3 3v1h4a2 2 0 0 1 2 2v3H3V8a2 2 0 0 1 2-2h4Zm2 0h2V5a1 1 0 0 0-2 0v1Zm-8 7h2v2h4v-2h6v2h4v3a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5v-3h-1Z" opacity="0"/><path d="M10 2h4a1 1 0 0 1 1 1v1h4a2 2 0 0 1 2 2v1.5h-7V9a2 2 0 0 1-4 0V7.5H3V6a2 2 0 0 1 2-2h4V3a1 1 0 0 1 1-1Zm-7 7.5h7V11a2 2 0 0 0 4 0V9.5h7V17a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9.5Z"/></svg>';
+            return '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M10 2h4a1 1 0 0 1 1 1v1h4a2 2 0 0 1 2 2v1.5h-7V9a2 2 0 0 1-4 0V7.5H3V6a2 2 0 0 1 2-2h4V3a1 1 0 0 1 1-1Zm-7 7.5h7V11a2 2 0 0 0 4 0V9.5h7V17a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9.5Z"/></svg>';
+        case 'soon':
+            return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 6 12 12 16 14"/></svg>';
     }
     return '';
 }
@@ -55,11 +62,12 @@ function icon_svg($name) {
     align-items:center;
     justify-content:center;
     position:relative;
-    overflow:hidden;
+    overflow-x:hidden;
     padding:40px 20px;
+    width: 100%;
   }
 
-  /* موج‌های پس‌زمینه مثل تصویر */
+  /* موج‌های پس‌زمینه */
   body::before, body::after {
     content:'';
     position:absolute;
@@ -68,15 +76,23 @@ function icon_svg($name) {
     background:linear-gradient(135deg,#16233f,#0a1120);
     z-index:0;
   }
-  body::before { top:-38vw; left:-15vw; transform:rotate(20deg); }
-  body::after  { bottom:-42vw; right:-12vw; }
+  /* body::before { top:-38vw; transform:rotate(20deg); }
+  body::after  { bottom:-42vw; right:-12vw; } */
 
-  main { position:relative; z-index:1; text-align:center; width:100%; }
+  main { 
+    position:relative; 
+    z-index:1; 
+    text-align:center; 
+    width:100%; 
+    display:flex; 
+    flex-direction:column; 
+    align-items:center; 
+    justify-content:center;
+  }
 
   .logo-mark {
     display:flex; justify-content:center; gap:6px;
     margin-bottom:14px;
-    transform:rotate(0deg);
   }
   .logo-mark i {
     display:block; width:26px; height:52px;
@@ -91,27 +107,22 @@ function icon_svg($name) {
     font-size:clamp(28px,4vw,40px);
     font-weight:500;
     letter-spacing:.5px;
-    margin-bottom:64px;
+    margin-bottom:50px;
     direction:ltr;
   }
   h1 .blue { color:#3b82f6; }
 
-.tools {
+  /* حالت دسکتاپ: ردیف افقی کاملاً مرکز و با ترتیب صحیح راست به چپ */
+  .tools {
     display: flex;
-    flex-wrap: wrap;
+    flex-direction: row;
     justify-content: center;
-    gap: 20px;
-    max-width: 600px;
+    align-items: center;
+    gap: 30px;
     width: 100%;
-    padding: 0 20px;
-    box-sizing: border-box;
-}
-
-.tool-card {
-    flex: 1 1 140px;
-    max-width: 180px;
-    /* بقیه استایل‌های کارت شما */
-}
+    max-width: 900px;
+    margin: 0 auto;
+  }
 
   .tool {
     text-decoration:none;
@@ -119,21 +130,20 @@ function icon_svg($name) {
     display:flex;
     flex-direction:column;
     align-items:center;
-    gap:18px;
+    gap:14px;
     transition:transform .25s ease;
   }
   .tool:hover { transform:translateY(-8px) scale(1.03); }
   .tool:active { transform:scale(.97); }
 
   .tool-icon {
-    width:118px; height:118px;
+    width:115px; height:115px;
     border-radius:26px;
     display:flex; align-items:center; justify-content:center;
     color:#fff;
     position:relative;
-    box-shadow:0 18px 40px rgba(0,0,0,.45);
   }
-  .tool-icon svg { width:58px; height:58px; }
+  .tool-icon svg { width:54px; height:54px; }
   .tool-icon .icon-text {
     position:absolute;
     font-family:Arial, sans-serif;
@@ -145,20 +155,30 @@ function icon_svg($name) {
   .green  { background:linear-gradient(145deg,#22c55e,#0d9488); box-shadow:0 18px 40px rgba(16,185,129,.35); }
   .purple { background:linear-gradient(145deg,#6366f1,#4f46e5); box-shadow:0 18px 40px rgba(99,102,241,.35); }
   .orange { background:linear-gradient(145deg,#f59e0b,#f97316); box-shadow:0 18px 40px rgba(249,115,22,.35); }
+  .gray   { background:linear-gradient(145deg,#334155,#1e293b); box-shadow:0 18px 40px rgba(100,116,139,.25); opacity: 0.85; }
 
-  .tool span.title { font-size:17px; font-weight:400; }
+  .tool span.title { font-size:16px; font-weight:400; color:#cbd5e1; }
 
-  footer { margin-top:70px; font-size:12px; color:#64748b; position:relative; z-index:1; }
+  footer { margin-top:60px; font-size:12px; color:#64748b; position:relative; z-index:1; }
 
-@media (max-width: 480px) {
+  /* حالت موبایل: گرید ۲ در ۲ متقارن */
+  @media (max-width: 600px) {
     .tools {
-        flex-direction: column;
-        align-items: center;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      max-width: 270px;
+      margin: 0 auto;
+      justify-items: center;
     }
-    .tool-card {
-        width: 100%;
-        max-width: 240px;
+    .tool-icon {
+      width: 95px;
+      height: 95px;
+      border-radius: 22px;
     }
+    .tool-icon svg { width: 44px; height: 44px; }
+    .tool span.title { font-size: 14px; }
+  }
 </style>
 </head>
 <body>
