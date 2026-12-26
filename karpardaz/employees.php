@@ -1,12 +1,21 @@
 <?php
+
+
+session_start();
+
+$is_admin = in_array($_SESSION['role'] ?? '', ['super_admin', 'manager'], true);
+// فقط مدیر ارشد و مدیر به این صفحه دسترسی دارند
+if (!isset($_SESSION['user_id']) || !$is_admin) {
+    header('Location: index.php');
+    exit;
+}
+
+
 require_once 'includes/db.php';
 require_once 'includes/sidebar.php';
 
 // فقط مدیر ارشد و مدیر به این صفحه دسترسی دارند
-if (!$is_admin) {
-    header('Location: index.php');
-    exit;
-}
+
 
 $message = '';
 $message_type = '';
