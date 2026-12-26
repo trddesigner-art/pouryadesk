@@ -9,7 +9,6 @@ if (!isset($_SESSION['user_id'])) {
 }
 
 require_once 'includes/db.php';
-require_once 'includes/sidebar.php';
 require_once 'includes/sms.php';
 
 
