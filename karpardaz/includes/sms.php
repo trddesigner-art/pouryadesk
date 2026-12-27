@@ -2,7 +2,7 @@
 // مشخصات پنل 0098SMS را فقط داخل همین فایل وارد کن.
 // این اطلاعات را در گفت‌وگو ارسال نکن.
 define('SMS_USERNAME', 'tsms6657');
-define('SMS_PASSWORD', 'P2txD22sw0^@');
+define('SMS_PASSWORD', 'Sy4h6)m^P1tB');
 define('SMS_FROM', '30006132'); // مثلاً 3000XXXX یا شماره اختصاصی پنل
 
 function sendSms($mobile, $text)
