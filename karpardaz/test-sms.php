@@ -1,7 +1,7 @@
 <?php
 require_once 'includes/sms.php';
 
-$mobile = '09123456789'; // شماره خودت را اینجا بنویس
+$mobile = '09149702028'; // شماره خودت را اینجا بنویس
 
 try {
     $client = new SoapClient(
