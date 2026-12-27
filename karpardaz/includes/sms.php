@@ -2,7 +2,7 @@
 // مشخصات پنل 0098SMS را فقط داخل همین فایل وارد کن.
 // این اطلاعات را در گفت‌وگو ارسال نکن.
 define('SMS_USERNAME', 'tsms6657');
-define('SMS_PASSWORD', '....حخعقغش...');
+define('SMS_PASSWORD', 'P2txD22sw0^@');
 define('SMS_FROM', '30006132'); // مثلاً 3000XXXX یا شماره اختصاصی پنل
 
 function sendSms($mobile, $text)
@@ -29,18 +29,20 @@ function sendSms($mobile, $text)
             ]
         );
 
-        $params = [
+        $result = $client->SendSMS([
             'username' => SMS_USERNAME,
             'password' => SMS_PASSWORD,
-            'smstext' => $text,
+            'text'     => $text,
             'mobileno' => $mobile,
-            'panelno' => SMS_FROM,
-        ];
-
-        $result = $client->__soapCall('SendSMS', [$params]);
+            'pnlno'    => SMS_FROM,
+        ]);
 
         error_log('0098SMS result: ' . print_r($result, true));
-        return true;
+
+        $code = $result->SendSMSResult ?? -999;
+        return is_numeric($code) && (int)$code > 0;
+
+
     } catch (Throwable $e) {
         error_log('0098SMS error: ' . $e->getMessage());
         return false;

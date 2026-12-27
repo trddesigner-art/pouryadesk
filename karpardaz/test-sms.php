@@ -1,24 +1,9 @@
 <?php
 require_once 'includes/sms.php';
 
-try {
-    $client = new SoapClient(
-        'http://webservice.0098sms.com/service.asmx?wsdl',
-        [
-            'cache_wsdl' => WSDL_CACHE_NONE,
-            'exceptions' => true,
-            'encoding'   => 'UTF-8',
-        ]
-    );
+$mobile = '09149702028'; // <-- شماره موبایل خودت را اینجا بنویس
+$text = 'تست ارسال پیامک کارپرداز';
 
-    $result = $client->RemainSms([
-        'username' => SMS_USERNAME,
-        'password' => SMS_PASSWORD,
-    ]);
+$result = sendSms($mobile, $text);
 
-    echo '<pre>';
-    print_r($result);
-    echo '</pre>';
-} catch (Throwable $e) {
-    echo 'خطا: ' . htmlspecialchars($e->getMessage());
-}
+echo $result ? 'ارسال موفق بود' : 'ارسال ناموفق بود';
