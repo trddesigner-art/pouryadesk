@@ -1,4 +1,9 @@
 <?php
+
+if (session_status() === PHP_SESSION_NONE) {
+    session_start();
+}
+
 // تنظیمات اتصال به دیتابیس
 $host     = 'localhost';
 $dbname   = 'karpardaz_db';
