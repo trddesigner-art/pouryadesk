@@ -10,6 +10,8 @@ if (!isset($_SESSION['user_id'])) {
 
 require_once 'includes/db.php';
 require_once 'includes/sidebar.php';
+require_once 'includes/sms.php';
+
 
 
 $message = '';
@@ -276,6 +278,20 @@ if ($date_error === '' && !empty($user_id)) {
                         sendSms($admin_mobile, $sms_text);
                     }
 
+                    // پیام رسید به کاربر
+                    $user_mobile_stmt = $pdo->prepare("SELECT mobile FROM users WHERE id = ?");
+                    $user_mobile_stmt->execute([$leave['user_id']]);
+                    $user_mobile = $user_mobile_stmt->fetchColumn();
+
+                    if (!empty($user_mobile)) {
+                        $user_sms_text = "درخواست مرخصی شما ثبت شد و در انتظار بررسی مدیر است\n"
+                            . "نوع: {$type_label}\n"
+                            . "تاریخ: {$leave['start_date']}"
+                            . (!empty($leave['end_date']) && $leave['end_date'] !== $leave['start_date']
+                                ? " تا {$leave['end_date']}" : "");
+
+                        sendSms($user_mobile, $user_sms_text);
+                    }
 
 
                 $message = 'درخواست مرخصی با موفقیت ثبت شد.';
